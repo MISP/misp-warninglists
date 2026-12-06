@@ -4,7 +4,6 @@
     "br-root-ca1-2020.ocsp.d-trust.net",
     "c.pki.goog",
     "cdn.d-trust-cloudcrl.net",
-    "cdp-ldap.intranet.eon.com",
     "cdp.disig.sk",
     "cdp.elektronicznypodpis.pl",
     "cdp1.disig.sk",
@@ -85,9 +84,7 @@
     "directory.d-trust.net",
     "directory.swisssign.net",
     "domorganisatieservicesocsp-g3.pkioverheid.nl",
-    "e.on-group-ca-2-2013.ocsp.d-trust.net",
     "eca.hinet.net",
-    "eon-group-ca-2-2013.ocsp.d-trust.net",
     "ev-root-ca1-2020.ocsp.d-trust.net",
     "grcl2.crl.telesec.de",
     "grcl2.ocsp.telesec.de",
@@ -158,7 +155,6 @@
     "oneocsp.microsoft.com",
     "pki-crl.atos.net",
     "pki-ocsp.atos.net",
-    "pki.intranet.eon.com",
     "pki0336.telesec.de",
     "pkipro.certsign.ro",
     "public.ocsp.identrust.com",
@@ -167,9 +163,6 @@
     "repo.bjca.cn",
     "repo1.secomtrust.net",
     "repository.secomtrust.net",
-    "root-c3-ca2-2009.ocsp.d-trust.net",
-    "root-c3-ca2-ev-2009.ocsp.d-trust.net",
-    "root-ca-3-2013.ocsp.d-trust.net",
     "root-ecdsa.digitalsign.pt",
     "root-rsa.digitalsign.pt",
     "rootca.twca.com.tw",
@@ -216,7 +209,6 @@
     "www.accv.es",
     "www.anf.es",
     "www.cert.fnmt.es",
-    "www.d-trust.net",
     "www.microsoft.com",
     "x1.c.lencr.org",
     "x2.c.lencr.org"
@@ -228,5 +220,5 @@
   ],
   "name": "CRL and OCSP domains",
   "type": "string",
-  "version": 20261123
+  "version": 20261206
 }

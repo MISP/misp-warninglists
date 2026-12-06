@@ -3,6 +3,11 @@
   "description": "Published source ranges of the internet-wide scanning organisation ONLYSCANS (onlyscans.com / onlyscans.net), as tracked by https://github.com/OpenFilters/internet-scanners",
   "list": [
     "104.105.18.64/32",
+    "138.68.7.3/32",
+    "144.126.239.222/32",
+    "159.223.3.153/32",
+    "165.22.206.203/32",
+    "165.227.237.19/32",
     "172.104.240.26/32",
     "172.104.42.54/32",
     "172.104.48.115/32",
@@ -23,6 +28,7 @@
     "172.239.142.176/32",
     "172.239.159.97/32",
     "172.239.9.150/32",
+    "198.199.72.45/32",
     "68.69.177.0/24"
   ],
   "matching_attributes": [
@@ -34,5 +40,5 @@
   ],
   "name": "ONLYSCANS (onlyscans.com / onlyscans.net) IP ranges used for scanning",
   "type": "cidr",
-  "version": 20261123
+  "version": 20261206
 }

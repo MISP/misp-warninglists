@@ -22,7 +22,6 @@
     "appsforoffice.microsoft.com",
     "aria.microsoft.com",
     "assets-yammer.com",
-    "auth.gfx.ms",
     "auth.microsoft.com",
     "autologon.microsoftazuread-sso.com",
     "azure-apim.net",
@@ -161,5 +160,5 @@
   ],
   "name": "List of known Office 365 URLs",
   "type": "hostname",
-  "version": 20261123
+  "version": 20261206
 }
