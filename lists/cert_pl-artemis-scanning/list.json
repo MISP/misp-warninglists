@@ -1,8 +1,6 @@
 {
-  "name": "CERT.PL IP address used for Artemis seecurity scanning",
-  "type": "cidr",
-  "version": 26120901,
-  "description": "Source: https://wiedza.cert.pl/systemy-cert-polska/uslugi/artemis/#przetwarzane-informacje",
+  "category": "known",
+  "description": "Scanner IP addresses published by CERT Polska (https://wiedza.cert.pl/systemy-cert-polska/uslugi/artemis/#jak-moge-powiazac-aktywnosc-w-moich-systemach-ze-skanowaniem-prowadzonym-przez-cert-polska)",
   "list": [
     "195.164.49.68",
     "195.164.49.69",
@@ -16,5 +14,8 @@
     "ip-src",
     "domain|ip",
     "ip-src|port"
-  ]
+  ],
+  "name": "CERT Polska Artemis scanner IP addresses",
+  "type": "cidr",
+  "version": 20261209
 }
