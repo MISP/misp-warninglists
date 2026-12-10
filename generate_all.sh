@@ -66,6 +66,7 @@ python3 generate-cisco-umbrella-blockpage.py
 python3 generate-zscaler.py
 python3 generate-onyphe-scanner.py
 python3 generate-modat-scanner.py
+python3 generate-cert-pl-artemis.py
 python3 generate-internetcleanup-scanner.py
 python3 generate-apple-domains.py
 python3 generate-icloud-private-relay.py
