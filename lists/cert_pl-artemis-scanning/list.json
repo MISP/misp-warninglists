@@ -1,0 +1,21 @@
+{
+  "category": "known",
+  "description": "Scanner IP addresses published by CERT Polska (https://wiedza.cert.pl/systemy-cert-polska/uslugi/artemis/#jak-moge-powiazac-aktywnosc-w-moich-systemach-ze-skanowaniem-prowadzonym-przez-cert-polska)",
+  "list": [
+    "195.164.49.68",
+    "195.164.49.69",
+    "195.164.49.70",
+    "195.164.49.71",
+    "195.164.49.72",
+    "195.164.49.73",
+    "195.164.49.74"
+  ],
+  "matching_attributes": [
+    "ip-src",
+    "domain|ip",
+    "ip-src|port"
+  ],
+  "name": "CERT Polska Artemis scanner IP addresses",
+  "type": "cidr",
+  "version": 20261209
+}
