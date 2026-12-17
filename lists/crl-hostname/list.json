@@ -17,7 +17,6 @@
     "crl-cpki.telekom.de",
     "crl-pro.litessl.com",
     "crl.anf.es",
-    "crl.certigna.com",
     "crl.certigna.fr",
     "crl.certsign.ro",
     "crl.certum.pl",
@@ -220,5 +219,5 @@
   ],
   "name": "CRL and OCSP domains",
   "type": "string",
-  "version": 20261206
+  "version": 20261210
 }
