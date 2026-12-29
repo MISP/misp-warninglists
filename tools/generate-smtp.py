@@ -39,7 +39,7 @@ domains = [
 
     # Italian ISP domains
     "libero.it", "virgilio.it", "hotmail.it", "aol.it", "tiscali.it",
-    "alice.it", "live.it", "yahoo.it", "email.it", "tin.it", "poste.it", "teletu.it",
+    "alice.it", "live.it", "yahoo.it", "email.it", "tin.it", "poste.it", "teletu.it", "aruba.it",
 
     # Russian ISP domains
     "bk.ru", "inbox.ru", "list.ru", "mail.ru", "rambler.ru", "yandex.by", "yandex.com", "yandex.kz", "yandex.ru",
