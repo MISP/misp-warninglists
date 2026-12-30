@@ -87,6 +87,7 @@ There is also a standalone software project called [misp-feedback](https://githu
 - [infrawatch-scanning/list.json](./lists/infrawatch-scanning/list.json) - **Infrawatch (infrawat.ch / infrawatch.com / infrawatch.app) IP ranges used for scanning** - _Published source ranges of the internet-wide scanning organisation Infrawatch (infrawat.ch / infrawatch.com / infrawatch.app), as tracked by https://github.com/OpenFilters/internet-scanners_
 - [internet-census-nt-scanning/list.json](./lists/internet-census-nt-scanning/list.json) - **Internet census IP Ranges Used for Scanning** - _List containing IP's associated with the Internet census scanners. This scanner CIDR range is extracted from CIRCL Network Telescope analysis on 2026/08/10_
 - [internetcleanup-scanner/list.json](./lists/internetcleanup-scanner/list.json) - **List of published IP address ranges for Internet Cleanup Foundation scanners** - _Internet Cleanup Foundation scaninfo (https://internetcleanup.foundation/scaninfo/)_
+- [internetdata-relay/list.json](./lists/internetdata-relay/list.json) - **List of known privacy relay and secure web gateway IP address ranges** - _Egress IP address ranges of Cloudflare WARP and of company web gateways such as Cisco's, from https://github.com/internetdata/relay-ip-database (CC BY-SA 4.0)_
 - [intrinsec-nt-scanning/list.json](./lists/intrinsec-nt-scanning/list.json) - **Intrinsec IP Ranges Used for Scanning** - _List containing IP's associated with the Intrinsec scanners. This scanner CIDR range is extracted from CIRCL Network Telescope analysis on 2026/08/10_
 - [ipinfo-nt-scanning/list.json](./lists/ipinfo-nt-scanning/list.json) - **Ipinfo IP Ranges Used for Scanning** - _List containing IP's associated with the Ipinfo scanners. This scanner CIDR range is extracted from CIRCL Network Telescope analysis on 2026/08/10_
 - [ipip-nt-scanning/list.json](./lists/ipip-nt-scanning/list.json) - **Ipip IP Ranges Used for Scanning** - _List containing IP's associated with the Ipip scanners. This scanner CIDR range is extracted from CIRCL Network Telescope analysis on 2026/08/10_
@@ -237,3 +238,6 @@ MISP warning-lists are licensed under [CC0 1.0 Universal (CC0 1.0)](https://crea
 
 The X4BNet-derived VPN and datacenter data retain their upstream
 [MIT license notice](doc/licenses/X4BNet-lists_vpn.txt).
+
+The `internetdata-relay` data is licensed under
+[CC BY-SA 4.0](doc/licenses/InternetData-relay-ip-database.txt).
