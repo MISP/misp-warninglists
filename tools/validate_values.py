@@ -6,7 +6,7 @@ from ipaddress import ip_network
 from pathlib import Path
 from typing import List, Iterator, Optional, Tuple
 
-HOSTNAME_RE = re.compile(r"(?!-)[A-Z\d-]{1,63}(?<!-)$", re.IGNORECASE)
+HOSTNAME_RE = re.compile(r"[A-Z\d_-]{1,63}$", re.IGNORECASE)
 
 PHP_DELIMITED_RE = re.compile(r"^(?P<delim>[^A-Za-z0-9\\\s])(?P<pattern>.*)(?P=delim)(?P<flags>[A-Za-z]*)$", re.DOTALL)
 PCRE_MODIFIERS = set("imsxuADSUXJn")
@@ -72,9 +72,8 @@ def validate_file(p: Path) -> Iterator[InvalidListValue]:
             invalid_values = validate(warninglist["list"], lambda value: ip_network(value, strict=True))
         elif warninglist["type"] == "regex":
             invalid_values = validate(warninglist["list"], lambda value: is_valid_regexp(value))
-    # Disabled, because current lists contains invalid domains
-    #    elif warninglist["type"] == "hostname":
-    #        invalid_values = validate_hostnames(warninglist["list"])
+        elif warninglist["type"] == "hostname":
+            invalid_values = validate(warninglist["list"], is_valid_hostname)
 
     for (value, exception) in invalid_values:
         yield InvalidListValue(p, value, str(exception))
