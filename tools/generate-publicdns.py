@@ -6,6 +6,7 @@ import logging
 from typing import List, Tuple
 
 from generator import download_to_file, get_version, write_to_file, get_abspath_source_file
+from validate_values import is_valid_hostname
 
 golden_servers_ipv4 = ['9.9.9.9', '8.8.8.8', '1.0.0.1', '1.1.1.3', '8.8.4.4', '1.1.1.1']
 
@@ -69,7 +70,8 @@ def get_lists_publidns(file) -> Tuple[List, List, List]:
                     if row[1] is not None:
                         row[1] = row[1].rstrip('.')
                         if ('.') in row[1]:
-                           lhostname.append(row[1])
+                            is_valid_hostname(row[1])
+                            lhostname.append(row[1])
                 except ValueError as exc:
                     logging.warning(str(exc))
 

@@ -38,7 +38,6 @@
     "citizensinformation.ie",
     "cluster.covid19india.org",
     "commons.nicovideo.jp",
-    "corona helden",
     "corona-data.ch",
     "corona.cloud",
     "corona.gov.bd",
@@ -328,5 +327,5 @@
   ],
   "name": "Valid covid-19 related domains",
   "type": "hostname",
-  "version": 20200423
+  "version": 20261231
 }
