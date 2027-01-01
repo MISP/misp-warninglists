@@ -205,6 +205,8 @@ There is also a standalone software project called [misp-feedback](https://githu
 
 If matching_attributes are not set, the list is matched against any type of attributes.
 
+Raise the `version` (today's date as `YYYYMMDD`) every time you change a list. MISP only updates a list it already has when the version is higher. `python3 tools/check_versions.py origin/main` shows the changed lists that still have the old version.
+
 ## type of warning list
 
 - ```string``` (default) - perfect match of a string in the warning list against matching attributes
