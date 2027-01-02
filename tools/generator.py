@@ -193,12 +193,17 @@ def write_to_file(warninglist, dst):
         try:
             with open(get_abspath_list_file(dst), 'r') as data_file:
                 existing_warninglist = unique_sorted_warninglist(json.load(data_file))
+                existing_version = existing_warninglist.get('version', 0)
                 existing_warninglist['version'] = None
                 new_warninglist = warninglist.copy()
                 new_warninglist['version'] = None
                 if new_warninglist == existing_warninglist:
                     logging.info("No changes to warninglist. Skiping version bump for {}.".format(get_abspath_list_file(dst)))
                     skip_updates = True
+                elif warninglist['version'] <= existing_version:
+                    # MISP ignores an update that does not raise the version,
+                    # for example the second one on the same day.
+                    warninglist['version'] = existing_version + 1
         except FileNotFoundError:
             # No existing version of the warninglist to compare to,
             # so always write the incoming version.
